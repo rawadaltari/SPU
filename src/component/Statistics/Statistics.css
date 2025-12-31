@@ -1,0 +1,44 @@
+/* Statistics.css */
+
+.stat-card {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(21, 37, 91, 0.15);
+}
+
+.stat-icon {
+  margin-bottom: 15px;
+}
+
+.stat-number {
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+.stat-label {
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* تخصيص ProgressBar */
+.progress {
+  background-color: rgba(21, 37, 91, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+.progress-bar.bg-primary {
+  background-color: #15255b !important;
+}
+
+.progress-bar.bg-danger {
+  background-color: #832b2c !important;
+}
